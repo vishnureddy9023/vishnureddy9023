@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @vishnureddy9023
-- 👀 I’m interested in pythonlanguage
-- 🌱 I’m currently learning python
-- 💞️ I’m looking to collaborate on Internships
-- 📫 How to reach me linkedln
+website: https://wrkr.dev, 
+bio: Cofounder, wrkr: a phone made for AI, for small business owners. I build and test every part
+
 
 <!---
 vishnureddy9023/vishnureddy9023 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
