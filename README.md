@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @vishnureddy9023
 website: https://wrkr.dev, 
-bio: Cofounder, wrkr: a phone made for AI, for small business owners. I build and test every part
+Cofounder, wrkr: a phone made for AI, for small business owners. I build and test every part
 
 
 <!---
